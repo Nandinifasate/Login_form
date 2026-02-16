@@ -1,0 +1,5 @@
+
+{
+  "name": "JDBC & Servlet Project Architect",
+  "description": "A developer tool that generates complete Java JDBC, Servlet, and HTML/CSS boilerplate code based on your MySQL database configuration."
+}
